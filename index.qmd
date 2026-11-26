@@ -1,6 +1,6 @@
 ---
 pagetitle: "Miguel Camacho Horvitz"
-description: "Economist and computational researcher working on infrastructure finance, public risk, and development."
+description: "Economist studying the political economy of finance, public provision, and development."
 page-layout: custom
 ---
 
@@ -14,8 +14,9 @@ page-layout: custom
 <div class="home-introduction">
 <section aria-labelledby="about-me-title">
 <h2 id="about-me-title">About me</h2>
-<p>I am an economist and computational researcher studying how economic conditions and power relations shape development, inequality, and political beliefs. My work draws on policy evaluation, experiments, numerical modelling, computational text analysis, and historical institutional analysis. My broader research interests span finance and development, technological change and labour markets, and political and media narratives.</p>
-<p>My proposed PhD work asks how currency hierarchy, financing arrangements, and institutional learning shape which public-purpose investments move forward, the state’s capacity to discipline supported capital, the development of productive capabilities, and the distribution of risk and returns. I am developing two empirical pilots: one compares successive generations of public-private partnership contracts in Chile, while the other examines energy-project finance in Malawi.</p>
+<p>I am an economist interested in the political economy of finance, public provision, and development. I study how public institutions direct resources, whose priorities shape those decisions, and their consequences for inequality and productive capacity. My research experience spans policy evaluation, experiments, quantitative modelling, and computational analysis, with graduate training in economics at the Paris School of Economics and computer science at Stanford University.</p>
+<p>My proposed doctoral research asks how societies secure affordable essential goods and services, sustain productive capacity, and reduce ecological costs. Focusing on Chile, I examine how changes in ownership, financing, and provision shape whose needs are met and who can influence decisions, drawing on historical, institutional, and quantitative research.</p>
+<p>My broader interests include development finance in Africa, with current work alongside Local Currency for Development (LC4D) on public development banks and currency risk, and technological change and labour markets.</p>
 </section>
 </div>
 </div>

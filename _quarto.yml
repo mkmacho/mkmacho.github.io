@@ -13,7 +13,7 @@ project:
 website:
   title: "Miguel Camacho Horvitz"
   site-url: "https://mkmacho.github.io"
-  description: "Applied economist studying infrastructure finance, public risk, and development, with experience in policy evaluation and computational research."
+  description: "Economist studying the political economy of finance, public provision, and development."
   favicon: assets/favicon.svg
   open-graph:
     locale: en_GB

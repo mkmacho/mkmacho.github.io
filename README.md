@@ -4,15 +4,21 @@ A small, application-focused academic website built with [Quarto](https://quarto
 
 ## Local workflow
 
-Requirements: Quarto 1.6 or later, a TeX distribution with `latexmk`, and Python 3 for the lightweight link/content checks.
+Requirements: Quarto 1.6 or later and Python 3 for the lightweight link/content checks.
 
 ```bash
-make all       # rebuild the sanitised CV and website
+make all       # check the reviewed CV exists and build the website
 make preview   # open a local live preview
 make check     # rebuild, then run local checks
 ```
 
-The generated website lives in `_site/` and is intentionally ignored by Git. The generated public CV at `assets/miguel-camacho-horvitz-cv.pdf` is committed so every rendered site has a stable download.
+The generated website lives in `_site/` and is intentionally ignored by Git. The reviewed public CV export at `assets/miguel-camacho-horvitz-cv.pdf` is committed so every rendered site has a stable download.
+
+To regenerate the social preview, run `make social-card` (requires ImageMagick). The font defaults to macOS Arial or DejaVu Sans; override it with `make social-card SOCIAL_CARD_FONT=/path/to/font.ttf` if needed.
+
+## Updating the CV
+
+The PDF in `assets/miguel-camacho-horvitz-cv.pdf` is the authoritative public CV. Replace it only with a reviewed export, checking text, links, metadata, and layout for public suitability. Keep private source material outside this repository. Update `cv.qmd` to match the export and its revision date, then run `make check`. Neither the local build nor GitHub Actions regenerates the PDF. The legacy LaTeX source is not the current CV.
 
 ## Content map
 
@@ -20,7 +26,7 @@ The generated website lives in `_site/` and is intentionally ignored by Git. The
 - `research.qmd`: research agenda and contribution-labelled outputs
 - `software.qmd`: open-source research software and replications
 - `cv.qmd`: accessible HTML CV and PDF download
-- `cv/miguel-camacho-horvitz-cv.tex`: sanitised public CV source
+- `cv/miguel-camacho-horvitz-cv.tex`: legacy CV source, retained for history; not used by the build
 - `assets/profile.jpg`: profile picture (large, ~3MB)
 - `assets/profile-small.jpg`: profile picture (small, ~500KB)
 - `photo-diary.qmd`: personal photo-diary page

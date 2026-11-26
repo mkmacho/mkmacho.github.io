@@ -2,13 +2,14 @@
 
 all: cv site
 
+# The reviewed PDF is a public export, never rebuilt from private sources here.
 cv:
-	mkdir -p assets cv/build
-	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=cv/build cv/miguel-camacho-horvitz-cv.tex
-	cp cv/build/miguel-camacho-horvitz-cv.pdf assets/miguel-camacho-horvitz-cv.pdf
+	test -s assets/miguel-camacho-horvitz-cv.pdf
+
+SOCIAL_CARD_FONT ?= $(shell if test -f /System/Library/Fonts/Supplemental/Arial.ttf; then echo /System/Library/Fonts/Supplemental/Arial.ttf; else echo DejaVu-Sans; fi)
 
 social-card:
-	magick -background none assets/social-card.svg assets/social-card.png
+	magick -font "$(SOCIAL_CARD_FONT)" -background none assets/social-card.svg assets/social-card.png
 
 site:
 	quarto render
@@ -20,5 +21,4 @@ check: all
 	./scripts/check-site.sh
 
 clean:
-	latexmk -C -outdir=cv/build cv/miguel-camacho-horvitz-cv.tex
 	rm -rf _site .quarto cv/build
