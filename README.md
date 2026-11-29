@@ -22,6 +22,14 @@ The PDF in `assets/miguel-camacho-horvitz-cv.pdf` is the authoritative public CV
 
 ## Content map
 
+The thesis download paths remain stable. The current local paper and supplement
+are the corrected 29 November 2026 documents built from the canonical
+`inequality-measurement-chile` repository. For future updates, rebuild and verify
+both documents there, copy the two reviewed PDFs into `assets/`, update the
+revision label in `research.qmd`, and run `make check`. Verify that the PDFs in
+`_site/assets/` have the same hashes as the reviewed source outputs. A local
+build does not publish the changes; deployment follows the workflow below.
+
 - `index.qmd`: first-impression profile and selected work
 - `research.qmd`: research agenda and contribution-labelled outputs
 - `software.qmd`: open-source research software and replications

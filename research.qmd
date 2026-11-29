@@ -23,9 +23,9 @@ page-layout: custom
 </div>
 <div class="work-grid research-output-grid">
 <article class="work-card">
-<span class="status-tag">Master’s thesis · September 2023, updated</span>
+<span class="status-tag">Master’s thesis · Corrected 29 November 2026</span>
 <h3>Reassessing Recent Inequality Trends in Chile: Income, Wealth, and Survey Disagreement, 2007–2024</h3>
-<p class="work-meta">Paris School of Economics</p>
+<p class="work-meta">Paris School of Economics · September 2023 thesis, revised September 2026</p>
 <p>The paper asks whether Chile’s well-documented decline in measured inequality persists in a different household-survey system. It combines six waves of the Household Financial Survey with a closest-concept CASEN comparison, income-component accounting, a survivor-domain check, and an audit of the survey ancestry behind international indicators.</p>
 <p>From 2017 to 2024, income inequality rises slightly in EFH’s point estimates while falling in CASEN’s closest comparable series; the difference between these estimated changes is not statistically significant. The findings show why conclusions about inequality trends need to distinguish survey systems and household resources.</p>
 <div class="work-links"><a class="text-link" href="assets/camacho-did-inequality-fall-in-chile.pdf">Read the paper</a><br><a class="text-link" href="assets/camacho-did-inequality-fall-in-chile-supplement.pdf">Technical supplement</a><br><a class="text-link" href="https://github.com/mkmacho/inequality-measurement-chile">Code and aggregate results</a></div>
